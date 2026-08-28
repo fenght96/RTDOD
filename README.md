@@ -1,3 +1,5 @@
+
+
 # RTDOD: A Large-scale RGB-Thermal Domain-incremental Object Detection Dataset for UAVs
 # Dataset 
 ![image](https://github.com/fenght96/RTDOD/blob/main/docs/samples.png)
@@ -13,3 +15,6 @@ and
 
 
 https://mega.nz/folder/pb0QEaSC#iVq4F3Ic4nU5MqPianPUiA (part 2)
+
+
+You can run `bash base_run.sh` to launch the provided baseline training commands.
